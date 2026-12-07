@@ -19,7 +19,7 @@ DB `bray3d.db` dibuat & di-seed otomatis saat start pertama.
 |---|---|
 | `SECRET_KEY` | session key; kalau kosong dibuat random & disimpan di `.secret_key` |
 | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | notifikasi order baru ke Telegram |
-| `WHATSAPP_NUMBER` | nomor WA admin untuk tombol pembayaran (default `6282299130985`) |
+| `WHATSAPP_NUMBER` | nomor WA admin untuk tombol pembayaran (default `6280000000000`) |
 | `ADMIN_EMAIL` | user yang daftar dengan email ini otomatis jadi admin |
 | `BRAY3D_DB` | path DB lain (dipakai test; nama file/env lama dipertahankan agar DB yang ada tetap terbaca) |
 

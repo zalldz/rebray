@@ -25,7 +25,7 @@ assert c.get("/shop/nope").status_code == 404
 # stage 4: quote page + ready-stock -> marketplace
 q = c.get("/quote")
 assert q.status_code == 200 and "price_per_gram" in q.text and "quote.js" in q.text and "Hitung Harga Cetak" in q.text
-assert '"price_per_gram_idr": 1500' in q.text and '"min_price_idr": 25000' in q.text and "6282299130985" in q.text
+assert '"price_per_gram_idr": 1500' in q.text and '"min_price_idr": 25000' in q.text and "6280000000000" in q.text
 for path in ["/", "/shop"]:
     assert 'href="/quote"' in c.get(path).text, path  # nav + landing card / shop banner
 assert "Hitung Harga Cetak →" in home
@@ -59,7 +59,7 @@ assert r.status_code == 302 and r.location.endswith("/orders/1"), r.location
 page = c.get("/orders/1").text
 assert "Rp50.000" in page and "Menunggu" in page
 from urllib.parse import unquote  # noqa: E402
-wa = re.search(r'href="(https://wa\.me/6282299130985\?text=[^"]+)"', page).group(1)
+wa = re.search(r'href="(https://wa\.me/6280000000000\?text=[^"]+)"', page).group(1)
 msg = unquote(wa.split("text=", 1)[1])
 assert "pesanan #1" in msg and "Nama: Budi" in msg and "- Clicker Fidget (model clicky, body hitam, aksen hijau) x2 = Rp50.000" in msg and "Total: Rp50.000" in msg, msg
 assert "Lanjut Pembayaran via WhatsApp" in page

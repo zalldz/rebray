@@ -84,7 +84,7 @@ MARKETPLACE = {
 
 def default_settings():
     return {"price_per_gram_idr": "1500", "min_price_idr": "25000",
-            "wa_number": os.environ.get("WHATSAPP_NUMBER", "6282299130985"),
+            "wa_number": os.environ.get("WHATSAPP_NUMBER", "6280000000000"),
             "shipping_note": "Belum termasuk ongkir — dihitung terpisah sesuai alamat pengiriman.",
             **{k: v for k, (_label, v) in SITE_TEXTS.items()}}
 
